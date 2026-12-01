@@ -1,6 +1,6 @@
 # Wenceslaus Dsilva
 
-CTO at [Rooftop](https://rooftopapp.com), an art marketplace. Based in Mumbai. Twenty years building payment, marketplace, and supply-chain systems, and I still write code most days.
+CTO at [Rooftop](https://rooftopapp.com), an art marketplace. Based in Mumbai. Twenty years in software, mostly payment, marketplace, and supply-chain systems. I still write code most days.
 
 [Website](https://w1d.pro) · [CV](https://w1d.pro/CV/Wenceslaus_Dsilva_CTO_VP_Engineering_Resume.pdf) · [LinkedIn](https://linkedin.com/in/wenceslaus-dsilva) · [X](https://x.com/deadmantfa) · [Email](mailto:wenceslausdsilva@gmail.com)
 
