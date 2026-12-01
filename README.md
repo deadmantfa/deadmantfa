@@ -8,10 +8,7 @@ CTO and software architect in Mumbai. Twenty years in software, mostly payment, 
 
 ## What I've built
 
-I was CTO at Rooftop, an art marketplace, from 2022 to 2026. There I shipped **Lift**, which narrates 300+ artworks in 10 languages and has passed 10,000 views. I also built a gallery kiosk in Flutter on a Raspberry Pi that prints postcards from the catalogue (four weeks), and a seller liveness check in Angular and TensorFlow.js (eight days).
-
-Earlier:
-
+- **Rooftop** (CTO, 2022-2026): **Lift**, which narrates 300+ artworks in 10 languages and has passed 10,000 views; a gallery kiosk in Flutter on a Raspberry Pi that prints postcards from the catalogue, built in four weeks; and a seller liveness check in Angular and TensorFlow.js, built in eight days.
 - **IndieFolio**: colour-based search for creatives on Elasticsearch, with 100% uptime across three years of 10x growth.
 - **Food Darzee**: an ERP that automated 80% of supply-chain operations and scaled the business from 1,000 to 10,000+ daily subscribers.
 - **OnFees**: payment failover across multiple gateways, with 99.99% uptime and $50M+ processed in the first year.
